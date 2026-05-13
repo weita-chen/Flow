@@ -1,0 +1,23 @@
+# Obsidian
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Drafts you don't want public yet
+drafts/private/
+journal/private/
+
+# Build output (if you wire up Quartz / Hugo / Astro later)
+public/
+dist/
+build/
+.cache/
+node_modules/
